@@ -244,13 +244,86 @@ class Phone implements MusicPlayer {
 | protected | ✅          | ✅            | ✅        | ❌              |
 | public    | ✅          | ✅            | ✅        | ✅              |
 
-### Additional Core Topics
+## 3. Additional Core Topics
 
-* Constructors
-* Static Keyword
-* this & super
-* final Keyword
-* Packages
-* Exception Handling
-* Collections Framework
-* Streams and Lambdas (Java 8+)
+### 3.1 Constructors
+
+```java
+class Person {
+    String name;
+    int age;
+
+    Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+```
+
+### 3.2 Static Keyword
+
+```java
+class Counter {
+    static int count = 0;
+    Counter() { count++; }
+}
+```
+
+### 3.3 this & super
+
+```java
+class Parent {
+    void show() { System.out.println("Parent method"); }
+}
+
+class Child extends Parent {
+    void show() {
+        super.show();
+        System.out.println("Child method");
+    }
+}
+```
+
+### 3.4 final Keyword
+
+```java
+final class Constants {
+    final double PI = 3.14159;
+}
+```
+
+### 3.5 Packages
+
+```java
+package mypackage;
+public class MyClass {}
+```
+
+### 3.6 Exception Handling
+
+```java
+try {
+    int data = 50 / 0;
+} catch (ArithmeticException e) {
+    System.out.println(e);
+} finally {
+    System.out.println("Finally block executed");
+}
+```
+
+### 3.7 Collections Framework
+
+```java
+import java.util.ArrayList;
+ArrayList<String> list = new ArrayList<>();
+list.add("Apple");
+list.add("Banana");
+```
+
+### 3.8 Streams and Lambdas (Java 8+)
+
+```java
+import java.util.*;
+List<Integer> numbers = Arrays.asList(1,2,3,4,5);
+numbers.stream().filter(n -> n%2==0).forEach(System.out::println);
+```
